@@ -367,6 +367,17 @@ img { max-width: 100%; display: block; }
   padding-right: 0;
 }
 
+.schedule-table td.ora { font-weight: 700; color: var(--accent-dark); }
+.schedule-table th:last-child,
+.schedule-table td.sede { text-align: right; padding-right: 0; }
+.schedule-table td.sede { font-size: 0.85rem; font-weight: 700; }
+.schedule-table td.sede--sp { color: var(--peach); }
+.schedule-table td.sede--sv { color: var(--accent); }
+.schedule-table td[rowspan] { vertical-align: top; }
+.schedule-table tr.row-split td { border-bottom-style: dashed; }
+
+.reperibilita-days a { color: inherit; font-weight: 700; }
+
 .reperibilita-block {
   padding: 0.9rem 0;
   border-bottom: 1px solid var(--bg);

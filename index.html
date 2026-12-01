@@ -45,8 +45,10 @@
       { "@type": "City", "name": "Galliera" }
     ],
     "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Friday"], "opens": "16:00", "closes": "19:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "09:30", "closes": "12:30" }
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Friday"], "opens": "16:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "09:00", "closes": "11:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "11:30", "closes": "14:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:00", "closes": "13:00" }
     ],
     "sameAs": [
       "https://www.miodottore.it/laura-bruni-2"
@@ -127,7 +129,7 @@
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="icon-sm">
                 <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/>
               </svg>
-              Ambulatorio
+              Ambulatori
             </h3>
             <p class="card-address">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="icon-xs">
@@ -135,20 +137,28 @@
               </svg>
               <a href="https://maps.google.com/?q=Via+Asia+61,+San+Pietro+in+Casale,+BO" target="_blank" rel="noopener">Via Asia 61, San Pietro in Casale (BO)</a>
             </p>
+            <p class="card-address">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="icon-xs">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+              </svg>
+              <a href="https://maps.google.com/?q=Via+della+Pace+41/D,+San+Venanzio+di+Galliera,+BO" target="_blank" rel="noopener">Via della Pace 41/D, San Venanzio di Galliera (BO)</a>
+            </p>
             <p class="card-note">Solo su appuntamento</p>
             <table class="schedule-table">
               <thead>
                 <tr>
                   <th scope="col">Giorno</th>
                   <th scope="col">Orario</th>
+                  <th scope="col">Sede</th>
                 </tr>
               </thead>
               <tbody>
-                <tr><td>Lunedì</td><td>16:00 – 19:00</td></tr>
-                <tr><td>Martedì</td><td>09:30 – 12:30</td></tr>
-                <tr><td>Mercoledì</td><td>09:30 – 12:30</td></tr>
-                <tr><td>Giovedì</td><td>09:30 – 12:30</td></tr>
-                <tr><td>Venerdì</td><td>16:00 – 19:00</td></tr>
+                <tr><td>Lunedì</td><td class="ora">16:00 – 19:00</td><td class="sede sede--sp">San Pietro</td></tr>
+                <tr class="row-split"><td rowspan="2">Martedì</td><td class="ora">09:00 – 11:00</td><td class="sede sede--sp">San Pietro</td></tr>
+                <tr><td class="ora">11:30 – 14:30</td><td class="sede sede--sv">San Venanzio</td></tr>
+                <tr><td>Mercoledì</td><td class="ora">16:00 – 19:00</td><td class="sede sede--sp">San Pietro</td></tr>
+                <tr><td>Giovedì</td><td class="ora">09:00 – 13:00</td><td class="sede sede--sp">San Pietro</td></tr>
+                <tr><td>Venerdì</td><td class="ora">16:00 – 19:00</td><td class="sede sede--sp">San Pietro</td></tr>
               </tbody>
             </table>
           </div>
@@ -166,20 +176,19 @@
               <p class="reperibilita-time">08:00 – 10:00</p>
             </div>
             <div class="reperibilita-block">
-              <p class="reperibilita-label">Consigli medici e appuntamenti non urgenti</p>
-              <div class="reperibilita-row">
-                <div>
-                  <p class="reperibilita-days">Lun e Ven</p>
-                  <p class="reperibilita-time">14:00 – 16:00</p>
-                </div>
-                <div>
-                  <p class="reperibilita-days">Mar, Mer, Gio</p>
-                  <p class="reperibilita-time">12:30 – 14:30</p>
-                </div>
-              </div>
+              <p class="reperibilita-label">Consigli non urgenti</p>
+              <p class="reperibilita-days">Telefono</p>
+              <p class="reperibilita-time">14:00 – 16:00</p>
+              <p class="reperibilita-days">oppure messaggio WhatsApp</p>
+            </div>
+            <div class="reperibilita-block">
+              <p class="reperibilita-label">Appuntamenti, farmaci cronici, libretti sport</p>
+              <p class="reperibilita-days">Lunedì – Venerdì · <a href="tel:+390516662950">051 6662950</a></p>
+              <p class="reperibilita-time">08:00 – 14:00</p>
             </div>
             <p class="card-note card-note--info">
-              Il telefono resta acceso anche fuori orario per urgenze. Se non rispondo subito, sarete ricontattati. Vi chiedo di chiamare durante l'orario di ambulatorio solo per effettive urgenze.
+              Non chiamare durante l'orario di ambulatorio, salvo vere urgenze.<br>
+              Non lasciare messaggi vocali o in segreteria.
             </p>
           </div>
 
@@ -236,8 +245,32 @@
               </svg>
             </div>
             <div class="contact-info">
-              <span class="contact-label">Ambulatorio</span>
+              <span class="contact-label">Ambulatorio San Pietro in Casale</span>
               <span class="contact-value">Via Asia 61, San Pietro in Casale (40018)</span>
+            </div>
+          </a>
+
+          <a href="https://maps.google.com/?q=Via+della+Pace+41/D,+San+Venanzio+di+Galliera,+BO" target="_blank" rel="noopener" class="contact-card">
+            <div class="contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Ambulatorio San Venanzio di Galliera</span>
+              <span class="contact-value">Via della Pace 41/D, San Venanzio (40015)</span>
+            </div>
+          </a>
+
+          <a href="tel:+390516662950" class="contact-card">
+            <div class="contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+              </svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Appuntamenti (lun–ven 8–14)</span>
+              <span class="contact-value">051 6662950</span>
             </div>
           </a>
 
